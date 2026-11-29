@@ -28,11 +28,15 @@ while True :
 
   w,h = map(int,input_message.split())
 
-  if seat[w-1][h-1] == 'O':
+  if w >3 or h >5 :
+      print('없는 좌석 입니다.')  
+  elif seat[w-1][h-1] == 'O':
     seat[w-1][h-1] = 'X'
     print(f'{w}행 {h}열 예약 완료 입니다!')
     seats -= 1
     print(f'남은 좌석 : {seats}')
+
+  
   else:
     print('이미 예약된 좌석입니다.')
 

@@ -24,7 +24,7 @@ sales_list = sales.split(',')
 total = 0
 for item in sales_list :
     name, price = item.split(':')
-    print(f'{name}  {price}원')
+    print(f'{name:<10}  {price:>8,}원')
     total = total + int(price)
 print('-'*50)
-print(f'합계   {total}원')    
+print(f'합계   {total:>8}원')    

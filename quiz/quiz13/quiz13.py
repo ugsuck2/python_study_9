@@ -11,7 +11,7 @@ print(is_even(num))
 # 문제 2
 def is_max_or_min_and_avg(**args) :
     max_value = 0
-    min_value = 0
+    min_value = float('inf')
     total = 0
     for i in args :
         if max_value < args[i] :
@@ -22,6 +22,7 @@ def is_max_or_min_and_avg(**args) :
 
     avg_value = total / len(args)
     return max_value, min_value, avg_value
+print(is_max_or_min_and_avg(a=10, b=20, c=30, d=40, e=50, f=60, g=70, h=80, i=90, j=100))
 
 # 문제 3
 def is_meal_time(hour) :
@@ -35,6 +36,7 @@ def is_meal_time(hour) :
         return '야식 시간입니다.'
     else :
         return '금식.'
+print(is_meal_time(9))
 
 # 문제 4
 def average(*args,digit=1) :

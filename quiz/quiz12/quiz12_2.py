@@ -5,11 +5,11 @@
 # ll
 # lo
 hello = 'Hello'
-for char in range(5) :
+for char in range(len(hello)) :
     if char == 4:
             break
     
-    print(hello[char],hello[char+1])
+    print(hello[char],hello[char+1],sep='')
     
 # 문제3) 단어 N-gram
 # 문장과 숫자 n 을 입력 받아서 단어 단위 n-gram 을 출력하세요.

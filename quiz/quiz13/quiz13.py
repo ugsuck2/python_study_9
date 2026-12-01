@@ -38,11 +38,13 @@ def is_meal_time(hour) :
     else :
         return '금식.'
 print(is_meal_time(9))
+for h in range(0, 24) :
+    print(f'{h}시 : {is_meal_time(h)}')
 
 # 문제 4
-def average(*args,digit=1) :
+def average(*args,digits=1) :
     total = 0
     for i in args :
         total += i
-    return round(total / len(args), digit)
-print(average(90, 85, 77, digit=2))
+    return round(total / len(args), digits)
+print(average(90, 85, 77, digits=2))

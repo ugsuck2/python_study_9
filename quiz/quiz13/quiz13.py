@@ -9,20 +9,21 @@ def is_even(num) :
 print(is_even(num))
 
 # 문제 2
-def is_max_or_min_and_avg(**args) :
+input_num = [int(x) for x in input('정수들을 입력하시오 :').split()]
+def is_max_or_min_and_avg(input_num) :
     max_value = 0
     min_value = float('inf')
     total = 0
-    for i in args :
-        if max_value < args[i] :
-            max_value = args[i]
-        if min_value > args[i] :
-            min_value = args[i]
-        total += args[i]
+    for i in input_num :
+        if max_value < i :
+            max_value = i
+        if min_value > i :
+            min_value = i
+        total += i
 
-    avg_value = total / len(args)
+    avg_value = total / len(input_num)
     return max_value, min_value, avg_value
-print(is_max_or_min_and_avg(a=10, b=20, c=30, d=40, e=50, f=60, g=70, h=80, i=90, j=100))
+print(is_max_or_min_and_avg(input_num))
 
 # 문제 3
 def is_meal_time(hour) :

@@ -70,6 +70,8 @@ class Rectangle:
 
     def get_area(self):
         return self.h*self.w
+    def get_perimeter(self):
+        return (self.h+self.w)*2
 
 rec = Rectangle(10, 5)
 print('넓이 :', rec.get_area())  

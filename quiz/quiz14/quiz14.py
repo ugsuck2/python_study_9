@@ -17,14 +17,14 @@ def power(base, exp) :
     if exp == 0:
         return 1
     return base * power(base,exp-1)
-print(power(2,10))
+print(power(3,3))
 # 문제3)
 # files = ['font', '1.png', '10.jpg', '11.gif', '2.jpg', '3.png', 'table.xslx', 'spec.docx']
 # - filter 와 lambda 로 이미지 파일(.jpg, .png, .gif)만 출력하세요.
 # - map 과 lambda 로 확장자만 뽑은 리스트를 출력하세요. (확장자가 없으면 '없음')
 files = ['font', '1.png', '10.jpg', '11.gif', '2.jpg', '3.png', 'table.xslx', 'spec.docx']
 
-image = [list(filter(lambda n: n[-1]=='g', files))]
+image = [list(filter(lambda x: x.endswith(('.jpg', '.png', '.gif')),files ))]
 print(image)
 extensions = list(map(lambda x: x.split('.')[-1] if '.' in x else '없음', files))
 print(extensions)

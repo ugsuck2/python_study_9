@@ -10,7 +10,7 @@ int('abc') ValueError
 {'a':100,'b':300} ['c'] KeyError
 
 '''
-'''
+
 # 예외 처리 : 에러 발생시, 프로그램 종료가 아니라 예외를 대처하고 계속 진행
 
 # try~except  : try 영역 코드 실행중 에러가 발생하면 except 블록 실행
@@ -69,7 +69,7 @@ else:
 finally :
     print('계산 끝!')
 
-'''
+
 # 예외 발생 시키기
 # raise
 
@@ -115,3 +115,4 @@ else :
     ss = 'ss'
 #ss  못쓴다
 avc = 'abc' #얘는 가능
+ss = 'ss'
